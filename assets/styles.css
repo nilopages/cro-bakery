@@ -110,7 +110,7 @@ body { background: #F7F2EC; }
 .fb-bar { display: flex; align-items: center; gap: 10px; padding-bottom: 40px; }
 .fb-logo { width: 28px; height: 28px; display: block; object-fit: cover; }
 .fb-brand { font-size: 13px; font-weight: 600; letter-spacing: normal; }
-.fb-draft { margin-left: auto; font-size: 9px; font-weight: 600; letter-spacing: 0.24em; color: var(--fb-faint); }
+.fb-draft { margin-left: auto; font-size: 9px; font-weight: 600; letter-spacing: normal; color: var(--fb-faint); }
 
 /* hero */
 .fb-hero { display: flex; flex-direction: column; gap: 16px; }
